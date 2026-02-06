@@ -1,0 +1,56 @@
+.service-status {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.service-status.compact {
+  border: none;
+  padding: 0;
+  gap: 4px;
+}
+
+.service-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.service-pill p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.service-pill small {
+  color: var(--muted);
+}
+
+.service-pill .icon {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.service-pill .icon.ok {
+  background: #10b981;
+}
+
+.service-pill .icon.error {
+  background: #ef4444;
+}
+
+.service-pill .icon.loading {
+  background: #f59e0b;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+

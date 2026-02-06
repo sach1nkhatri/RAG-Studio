@@ -1,0 +1,105 @@
+.ingestion-job-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.ingestion-job-card.running {
+  border-color: var(--primary);
+}
+
+.ingestion-job-card.failed {
+  border-color: var(--danger);
+}
+
+.ingestion-job-card.completed {
+  border-color: var(--success);
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 0.75rem;
+}
+
+.job-header h4 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+}
+
+.job-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.progress-bar {
+  height: 4px;
+  background: var(--bg-secondary);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--primary);
+  transition: width 0.3s;
+}
+
+.stages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.stage-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.stage-item.pending {
+  opacity: 0.5;
+}
+
+.stage-item.active {
+  background: var(--bg-secondary);
+  font-weight: 500;
+}
+
+.stage-item.completed {
+  opacity: 1;
+}
+
+.stage-item.failed {
+  background: var(--danger-light);
+  color: var(--danger);
+}
+
+.stage-icon {
+  font-size: 1.25rem;
+  width: 1.5rem;
+  text-align: center;
+}
+
+.stage-item p {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.stage-item small {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
+
+.stage-item small.error {
+  color: var(--danger);
+}

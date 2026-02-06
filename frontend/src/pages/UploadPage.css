@@ -1,0 +1,116 @@
+.upload-page .layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.upload-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.progress-indicator {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.progress-indicator .bar {
+  flex: 1;
+  background: var(--soft);
+  height: 8px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-indicator .fill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.2s ease;
+}
+
+.tips-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tips-card ul {
+  padding-left: 20px;
+  margin: 0;
+  color: var(--muted);
+}
+
+.tips-card h3 {
+  margin: 0;
+}
+
+.status-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.compute-mode-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.compute-mode-option {
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: start;
+  gap: 0.75rem;
+}
+
+.compute-mode-option:hover {
+  border-color: var(--primary);
+  background: var(--bg-secondary);
+}
+
+.compute-mode-option.active {
+  border-color: var(--primary);
+  background: rgba(var(--primary-rgb, 59, 130, 246), 0.1);
+}
+
+.compute-mode-option input[type="radio"] {
+  margin-top: 0.25rem;
+}
+
+.compute-mode-option > div {
+  flex: 1;
+}
+
+.compute-mode-option strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.compute-mode-option small {
+  display: block;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.compute-mode-option small.time {
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.compute-mode-option .produces {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border);
+}

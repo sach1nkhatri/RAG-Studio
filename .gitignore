@@ -1,0 +1,64 @@
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+*.env
+secrets/
+*.pem
+*.key
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/npm-debug.log*
+frontend/yarn-error.log*
+frontend/yarn-debug.log*
+frontend/.DS_Store
+
+# Backend
+backend/venv/
+backend/env/
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.py[cod]
+backend/**/*.py[cod]
+backend/*.pyo
+backend/**/*.pyo
+backend/.Python
+backend/data/
+backend/*.egg-info/
+backend/**/*.egg-info/
+backend/*.egg
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.coverage
+backend/htmlcov/
+
+# Database
+database/node_modules/
+database/data/*
+!database/data/.gitkeep
+database/npm-debug.log*
+database/.DS_Store
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE (optional - uncomment if you prefer not to commit)
+# .idea/
+# .vscode/
+# *.swp
+# *.swo
+
+# Logs and temp
+*.log
+tmp/
+temp/
+*.tmp

@@ -1,0 +1,114 @@
+.reprocess-modal {
+  max-width: 700px;
+  width: 100%;
+}
+
+.modal-body {
+  padding: 1.5rem;
+}
+
+.reprocess-info {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.compute-modes {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.mode-card {
+  padding: 1rem;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: var(--soft);
+}
+
+.mode-card:hover {
+  border-color: var(--accent);
+  background: var(--panel);
+}
+
+.mode-card.selected {
+  border-color: var(--accent);
+  background: var(--panel);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.mode-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.mode-header input[type="radio"] {
+  margin: 0;
+  cursor: pointer;
+}
+
+.mode-header label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  flex: 1;
+}
+
+.time-estimate {
+  font-size: 0.875rem;
+  color: var(--muted);
+  font-weight: normal;
+}
+
+.mode-description {
+  margin: 0.5rem 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.mode-outputs {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.outputs-label {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.outputs-list {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.output-badge {
+  padding: 0.25rem 0.5rem;
+  background: var(--soft);
+  border-radius: 4px;
+  font-size: 0.75rem;
+  color: var(--text);
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 2rem;
+  color: var(--muted);
+}

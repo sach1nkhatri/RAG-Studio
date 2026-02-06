@@ -1,0 +1,59 @@
+.document-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.document-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 12px;
+}
+
+.doc-main {
+  flex: 1;
+}
+
+.doc-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.artifacts-badges {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.badge {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  background: var(--bg-secondary);
+  border-radius: 4px;
+  color: var(--text);
+}
+
+.document-card.status-failed {
+  border-color: #f97316;
+  background: rgba(249, 115, 22, 0.07);
+}
+
+.document-card.status-processing {
+  border-style: dashed;
+}
+
+.document-card h4 {
+  margin: 0;
+}
+
+.btn.ghost.danger {
+  color: #b42318;
+  border-color: rgba(180, 35, 24, 0.4);
+}
+

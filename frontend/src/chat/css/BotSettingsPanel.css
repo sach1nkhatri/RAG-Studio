@@ -1,0 +1,53 @@
+.bot-settings .bot-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bot-settings .muted {
+  color: var(--muted);
+  margin: 0;
+}
+
+.bot-settings .scope-text {
+  color: var(--text);
+  font-size: 0.9rem;
+  margin: 4px 0 0;
+}
+
+.settings-grid {
+  display: grid;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  background: var(--soft);
+  color: var(--accent);
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.chip.danger {
+  background: #fee2e2;
+  color: #b42318;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.btn.ghost {
+  color: var(--accent);
+  border-color: rgba(37, 99, 235, 0.4);
+}
+

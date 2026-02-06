@@ -1,0 +1,180 @@
+.upload-page .layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.upload-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.progress-indicator {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.progress-indicator .bar {
+  flex: 1;
+  background: var(--soft);
+  height: 8px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-indicator .fill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.2s ease;
+}
+
+.tips-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tips-card ul {
+  padding-left: 20px;
+  margin: 0;
+  color: var(--muted);
+}
+
+.tips-card h3 {
+  margin: 0;
+}
+
+.status-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* File drop zone — high-quality upload UI */
+.file-input-hidden {
+  position: absolute;
+  width: 0.1px;
+  height: 0.1px;
+  opacity: 0;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.file-drop-zone {
+  position: relative;
+  min-height: 140px;
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  background: var(--background);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.file-drop-zone:hover,
+.file-drop-zone.dragging {
+  border-color: var(--accent);
+  background: rgba(var(--primary-rgb, 59, 130, 246), 0.04);
+}
+
+.file-drop-zone.has-file {
+  border-style: solid;
+  border-color: var(--accent);
+  background: rgba(var(--primary-rgb, 59, 130, 246), 0.06);
+}
+
+.file-drop-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 136px;
+  padding: 24px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.drop-icon {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+  opacity: 0.8;
+}
+
+.drop-text {
+  color: var(--text);
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.drop-text strong {
+  color: var(--accent);
+}
+
+.drop-hint {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+/* Selected file state */
+.file-selected {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 8px 16px;
+  background: var(--background);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.file-icon {
+  font-size: 1.5rem;
+}
+
+.file-name {
+  font-weight: 600;
+  color: var(--text);
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.file-size {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+.file-clear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background: var(--soft);
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.15s ease;
+}
+
+.file-clear:hover {
+  background: #fecaca;
+  color: #b91c1c;
+}
+
+[data-theme='dark'] .file-clear:hover {
+  background: rgba(220, 38, 38, 0.3);
+  color: #fca5a5;
+}
